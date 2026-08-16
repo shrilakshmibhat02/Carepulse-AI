@@ -1,0 +1,131 @@
+table,column,data_type,description,example
+admissions,admission_id,text,Unique synthetic admission identifier.,ADM00001
+admissions,patient_id,text,Unique synthetic patient identifier.,PAT00001
+admissions,age,integer,Patient age in years.,67
+admissions,gender,category,Synthetic recorded gender.,Female
+admissions,admission_type,category,"Emergency, Urgent, or Elective admission.",Emergency
+admissions,primary_diagnosis,category,Primary synthetic diagnosis group.,Pneumonia
+admissions,hypertension,binary,1 when hypertension is present.,1
+admissions,diabetes,binary,1 when diabetes is present.,0
+admissions,chronic_kidney_disease,binary,1 when chronic kidney disease is present.,1
+admissions,copd,binary,1 when COPD is present.,0
+admissions,heart_failure,binary,1 when heart failure is present.,1
+admissions,cancer,binary,1 when cancer is present.,0
+admissions,comorbidity_count,integer,Total synthetic comorbidity burden.,4
+admissions,prior_admissions_12m,integer,Admissions during the previous 12 months.,3
+admissions,prior_ed_visits_6m,integer,Emergency visits during the previous 6 months.,2
+admissions,length_of_stay_days,integer,Current length of stay in days.,8
+admissions,medication_count,integer,Active medicines at discharge.,9
+admissions,discharge_disposition,category,Planned discharge destination.,Home Health
+admissions,data_split,category,Supplied train/test split.,train
+admissions,readmitted_30d,binary target,1 for synthetic readmission within 30 days.,1
+vitals_labs_48h,admission_id,text,Links the observation to admissions.csv.,ADM00001
+vitals_labs_48h,hours_since_admission,integer,Observation time in the 48-hour window.,18
+vitals_labs_48h,heart_rate_bpm,numeric,Heart rate; may be missing.,102
+vitals_labs_48h,systolic_bp_mmhg,numeric,Systolic blood pressure; may be missing.,98
+vitals_labs_48h,respiratory_rate_bpm,numeric,Respiratory rate; may be missing.,24
+vitals_labs_48h,temperature_c,numeric,Temperature in Celsius; may be missing.,38.2
+vitals_labs_48h,oxygen_saturation_pct,numeric,Oxygen saturation percentage; may be missing.,91.5
+vitals_labs_48h,altered_mental_status,binary,Synthetic mental-status indicator.,1
+vitals_labs_48h,creatinine_mg_dl,numeric,Creatinine; may be missing.,1.8
+vitals_labs_48h,lactate_mmol_l,numeric,Lactate; may be missing.,2.7
+vitals_labs_48h,wbc_10e9_l,numeric,White blood cell count; may be missing.,13.4
+vitals_labs_48h,sodium_mmol_l,numeric,Sodium; may be missing.,136
+vitals_labs_48h,haemoglobin_g_dl,numeric,Haemoglobin; may be missing.,11.8
+model_features,admission_id,text,Unique admission identifier.,ADM00001
+model_features,age,integer,Patient age in years.,67
+model_features,gender,category,Synthetic recorded gender.,Female
+model_features,admission_type,category,"Emergency, Urgent, or Elective admission.",Emergency
+model_features,primary_diagnosis,category,Primary synthetic diagnosis group.,Pneumonia
+model_features,hypertension,binary,1 when hypertension is present.,1
+model_features,diabetes,binary,1 when diabetes is present.,0
+model_features,chronic_kidney_disease,binary,1 when chronic kidney disease is present.,1
+model_features,copd,binary,1 when COPD is present.,0
+model_features,heart_failure,binary,1 when heart failure is present.,1
+model_features,cancer,binary,1 when cancer is present.,0
+model_features,comorbidity_count,integer,Total synthetic comorbidity burden.,4
+model_features,prior_admissions_12m,integer,Admissions during the previous 12 months.,3
+model_features,prior_ed_visits_6m,integer,Emergency visits during the previous 6 months.,2
+model_features,length_of_stay_days,integer,Current length of stay in days.,8
+model_features,medication_count,integer,Active medicines at discharge.,9
+model_features,discharge_disposition,category,Planned discharge destination.,Home Health
+model_features,heart_rate_latest,numeric,Latest non-missing value in the 48-hour window.,varies
+model_features,heart_rate_mean,numeric,Mean value in the 48-hour window.,varies
+model_features,heart_rate_min,numeric,Minimum value in the 48-hour window.,varies
+model_features,heart_rate_max,numeric,Maximum value in the 48-hour window.,varies
+model_features,heart_rate_std,numeric,Standard deviation in the 48-hour window.,varies
+model_features,heart_rate_slope_per_hour,numeric,Linear trend slope per hour.,varies
+model_features,heart_rate_missing_rate,numeric,Fraction of missing observations.,varies
+model_features,systolic_bp_latest,numeric,Latest non-missing value in the 48-hour window.,varies
+model_features,systolic_bp_mean,numeric,Mean value in the 48-hour window.,varies
+model_features,systolic_bp_min,numeric,Minimum value in the 48-hour window.,varies
+model_features,systolic_bp_max,numeric,Maximum value in the 48-hour window.,varies
+model_features,systolic_bp_std,numeric,Standard deviation in the 48-hour window.,varies
+model_features,systolic_bp_slope_per_hour,numeric,Linear trend slope per hour.,varies
+model_features,systolic_bp_missing_rate,numeric,Fraction of missing observations.,varies
+model_features,respiratory_rate_latest,numeric,Latest non-missing value in the 48-hour window.,varies
+model_features,respiratory_rate_mean,numeric,Mean value in the 48-hour window.,varies
+model_features,respiratory_rate_min,numeric,Minimum value in the 48-hour window.,varies
+model_features,respiratory_rate_max,numeric,Maximum value in the 48-hour window.,varies
+model_features,respiratory_rate_std,numeric,Standard deviation in the 48-hour window.,varies
+model_features,respiratory_rate_slope_per_hour,numeric,Linear trend slope per hour.,varies
+model_features,respiratory_rate_missing_rate,numeric,Fraction of missing observations.,varies
+model_features,temperature_latest,numeric,Latest non-missing value in the 48-hour window.,varies
+model_features,temperature_mean,numeric,Mean value in the 48-hour window.,varies
+model_features,temperature_min,numeric,Minimum value in the 48-hour window.,varies
+model_features,temperature_max,numeric,Maximum value in the 48-hour window.,varies
+model_features,temperature_std,numeric,Standard deviation in the 48-hour window.,varies
+model_features,temperature_slope_per_hour,numeric,Linear trend slope per hour.,varies
+model_features,temperature_missing_rate,numeric,Fraction of missing observations.,varies
+model_features,oxygen_saturation_latest,numeric,Latest non-missing value in the 48-hour window.,varies
+model_features,oxygen_saturation_mean,numeric,Mean value in the 48-hour window.,varies
+model_features,oxygen_saturation_min,numeric,Minimum value in the 48-hour window.,varies
+model_features,oxygen_saturation_max,numeric,Maximum value in the 48-hour window.,varies
+model_features,oxygen_saturation_std,numeric,Standard deviation in the 48-hour window.,varies
+model_features,oxygen_saturation_slope_per_hour,numeric,Linear trend slope per hour.,varies
+model_features,oxygen_saturation_missing_rate,numeric,Fraction of missing observations.,varies
+model_features,creatinine_latest,numeric,Latest non-missing value in the 48-hour window.,varies
+model_features,creatinine_mean,numeric,Mean value in the 48-hour window.,varies
+model_features,creatinine_min,numeric,Minimum value in the 48-hour window.,varies
+model_features,creatinine_max,numeric,Maximum value in the 48-hour window.,varies
+model_features,creatinine_std,numeric,Standard deviation in the 48-hour window.,varies
+model_features,creatinine_slope_per_hour,numeric,Linear trend slope per hour.,varies
+model_features,creatinine_missing_rate,numeric,Fraction of missing observations.,varies
+model_features,lactate_latest,numeric,Latest non-missing value in the 48-hour window.,varies
+model_features,lactate_mean,numeric,Mean value in the 48-hour window.,varies
+model_features,lactate_min,numeric,Minimum value in the 48-hour window.,varies
+model_features,lactate_max,numeric,Maximum value in the 48-hour window.,varies
+model_features,lactate_std,numeric,Standard deviation in the 48-hour window.,varies
+model_features,lactate_slope_per_hour,numeric,Linear trend slope per hour.,varies
+model_features,lactate_missing_rate,numeric,Fraction of missing observations.,varies
+model_features,wbc_latest,numeric,Latest non-missing value in the 48-hour window.,varies
+model_features,wbc_mean,numeric,Mean value in the 48-hour window.,varies
+model_features,wbc_min,numeric,Minimum value in the 48-hour window.,varies
+model_features,wbc_max,numeric,Maximum value in the 48-hour window.,varies
+model_features,wbc_std,numeric,Standard deviation in the 48-hour window.,varies
+model_features,wbc_slope_per_hour,numeric,Linear trend slope per hour.,varies
+model_features,wbc_missing_rate,numeric,Fraction of missing observations.,varies
+model_features,sodium_latest,numeric,Latest non-missing value in the 48-hour window.,varies
+model_features,sodium_mean,numeric,Mean value in the 48-hour window.,varies
+model_features,sodium_min,numeric,Minimum value in the 48-hour window.,varies
+model_features,sodium_max,numeric,Maximum value in the 48-hour window.,varies
+model_features,sodium_std,numeric,Standard deviation in the 48-hour window.,varies
+model_features,sodium_slope_per_hour,numeric,Linear trend slope per hour.,varies
+model_features,sodium_missing_rate,numeric,Fraction of missing observations.,varies
+model_features,haemoglobin_latest,numeric,Latest non-missing value in the 48-hour window.,varies
+model_features,haemoglobin_mean,numeric,Mean value in the 48-hour window.,varies
+model_features,haemoglobin_min,numeric,Minimum value in the 48-hour window.,varies
+model_features,haemoglobin_max,numeric,Maximum value in the 48-hour window.,varies
+model_features,haemoglobin_std,numeric,Standard deviation in the 48-hour window.,varies
+model_features,haemoglobin_slope_per_hour,numeric,Linear trend slope per hour.,varies
+model_features,haemoglobin_missing_rate,numeric,Fraction of missing observations.,varies
+model_features,altered_mental_status_latest,binary,Latest mental-status indicator.,0
+model_features,shock_index_latest,numeric,Latest heart rate divided by latest systolic blood pressure.,0.96
+model_features,qsofa_like_score,integer,Portfolio-only qSOFA-like feature; not clinically validated.,2
+model_features,oxygen_instability_score,integer,Synthetic low-oxygen/trend/variability score.,2
+model_features,renal_risk_score,integer,Synthetic CKD/creatinine risk score.,2
+model_features,infection_risk_score,integer,Synthetic temperature/WBC/lactate/diagnosis score.,3
+model_features,lab_missingness_index,numeric,Average missingness across laboratory measurements.,0.20
+model_features,clinical_deterioration_score,numeric,Synthetic composite feature; not a medical score.,8.4
+model_features,data_split,category,Supplied train/test split.,test
+model_features,readmitted_30d,binary target,1 for synthetic readmission within 30 days.,1

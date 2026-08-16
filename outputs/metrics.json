@@ -1,0 +1,53 @@
+{
+  "selected_model": "Logistic Regression",
+  "selection_metric": "validation_pr_auc",
+  "selected_threshold": 0.44999999999999984,
+  "training_rows": 2100,
+  "test_rows": 700,
+  "test_metrics": {
+    "roc_auc": 0.6761109547487256,
+    "pr_auc": 0.4414749493377072,
+    "threshold": 0.44999999999999984,
+    "f1": 0.45436893203883494,
+    "precision": 0.3567073170731707,
+    "recall": 0.6256684491978609
+  },
+  "test_confusion_matrix": [
+    [
+      302,
+      211
+    ],
+    [
+      70,
+      117
+    ]
+  ],
+  "test_classification_report": {
+    "0": {
+      "precision": 0.8118279569892473,
+      "recall": 0.5886939571150097,
+      "f1-score": 0.6824858757062147,
+      "support": 513.0
+    },
+    "1": {
+      "precision": 0.3567073170731707,
+      "recall": 0.6256684491978609,
+      "f1-score": 0.45436893203883494,
+      "support": 187.0
+    },
+    "accuracy": 0.5985714285714285,
+    "macro avg": {
+      "precision": 0.584267637031209,
+      "recall": 0.6071812031564353,
+      "f1-score": 0.5684274038725248,
+      "support": 700.0
+    },
+    "weighted avg": {
+      "precision": 0.6902457288973811,
+      "recall": 0.5985714285714285,
+      "f1-score": 0.6215460636122146,
+      "support": 700.0
+    }
+  },
+  "important_note": "Synthetic portfolio dataset only. Not a validated clinical model or medical device."
+}
